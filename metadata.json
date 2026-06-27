@@ -1,0 +1,6 @@
+{
+  "name": "AI Fake Job Detector",
+  "description": "An end-to-end Machine Learning and NLP system to identify fraudulent job postings using text analysis and model predictions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
